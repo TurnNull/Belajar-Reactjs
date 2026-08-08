@@ -9,7 +9,7 @@ function Article() {
             </div>
             <div>{name}</div>
             <div>
-                {titles.length((title) => {
+                {titles.map((title) => {
                     return (
                         <>
                         <div>{title}</div>
