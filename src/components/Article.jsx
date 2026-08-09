@@ -1,21 +1,13 @@
-function Article() {
-    const name = "Zerror";
-    const titles = ['mero', 'zero'];
-    
+function Article(props) {
     return (
         <>
             <div>
                  My Article, In here!!
             </div>
-            <div>{name}</div>
+            <div>{props.name}</div>
             <div>
-                {titles.map((title) => {
-                    return (
-                        <>
-                        <div>{title}</div>
-                        <div>{title}</div>
-                        </>
-                    );
+                {props.titles.map((title) => {
+                    return <div>{title}</div>;
                 })}
             </div>
         </>
