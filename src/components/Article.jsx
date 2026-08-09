@@ -1,15 +1,15 @@
 function Article(props) {
     return (
         <>
-            <div>
-                 My Article, In here!!
+            <div id="column">
+                <h3>Title: {props.title}</h3>
+                <div>
+                    <small>
+                        Date: {props.date} Tags: {props.tags.join(", ")}
+                    </small>
+                </div>
             </div>
-            <div>{props.name}</div>
-            <div>
-                {props.titles.map((title) => {
-                    return <div>{title}</div>;
-                })}
-            </div>
+            <br />
         </>
     )
 }

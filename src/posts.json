@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Tutorial ReactJS",
+        "date": "09-08-2026",
+        "tags": ["backend", "react"]
+    },
+    {
+        "title": "Belajar Machien Learning Pemula",
+        "date": "10-08-2026",
+        "tags": ["machine-learning", "python"]
+    },
+    {
+        "title": "Cara Membuat Website Intergrasi dengan AI",
+        "date": "11-08-2026",
+        "tags": ["fullstack", "AI", "ML"]
+    }
+]
