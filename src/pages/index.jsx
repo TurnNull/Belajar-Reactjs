@@ -1,22 +1,24 @@
-import Posts from "../posts.json"
-import {useState} from "react"
 import Article from "../components/Article"
+import Search from "../components/Serach"
+import postsData from "../posts.json"
+import { useState } from "react"
 
 function HomePage() {
-    const [search, setSearch] = useState("");
+    const [posts, setPosts] = useState(postsData);
 
-    const changeSearch = (event) => {
-        setSearch(event.target.value);
-    };
+    const onSearchChange = (value) => { 
+        const filteredPosts = postsData.filter((item) => 
+        item.title.includes(value)
+    );
+        setPosts(filteredPosts);
+    }
 
     return (
         <>
         <h1>Simple Blog</h1>
         <div id="post-column">
-        <div>Cari Data: <input type="text" onChange={changeSearch} /></div>
-        <small>Ditemukan 0 data dengan kata: {search}</small>
-
-            {Posts.map(({title, date, tags}, index) => (
+        <Search onSearchChange={onSearchChange}/>
+            {posts.map(({title, date, tags}, index) => (
                 <Article {...{title, date, tags}} key={index} />
             ))}
         </div>
