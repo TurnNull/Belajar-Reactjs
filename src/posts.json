@@ -2,16 +2,19 @@
     {
         "title": "Tutorial ReactJS",
         "date": "09-08-2026",
-        "tags": ["backend", "react"]
+        "tags": ["backend", "react"],
+        "isNew": true
     },
     {
         "title": "Belajar Machine Learning Pemula",
         "date": "10-08-2026",
-        "tags": ["machine-learning", "python"]
+        "tags": ["machine-learning", "python"],
+        "isNew": true
     },
     {
         "title": "Cara Membuat Website Intergrasi dengan AI",
         "date": "11-08-2026",
-        "tags": ["fullstack", "AI", "ML"]
+        "tags": ["fullstack", "AI", "ML"],
+        "isNew": false
     }
 ]

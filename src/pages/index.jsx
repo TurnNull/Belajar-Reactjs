@@ -20,8 +20,8 @@ function HomePage() {
         <h1>Simple Blog</h1>
         <div id="post-column">
         <Search onSearchChange={onSearchChange} totalPost={totalPost} />
-            {posts.map(({title, date, tags}, index) => (
-                <Article {...{title, date, tags}} key={index} />
+            {posts.map((props, index) => (
+                <Article {...props} key={index} />
             ))}
         </div>
         </>
